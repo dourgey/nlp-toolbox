@@ -1,0 +1,9 @@
+model: bert_frozen
+checkpoint: google-bert/bert-base-chinese
+pooling: mean
+max_length: 64
+batch_size: 4
+device: cpu
+output_dir: runs/representation/bert_frozen
+data:
+  predict: examples/representation/predict.jsonl

@@ -1,0 +1,6 @@
+{"id": "en-test-01", "text": "The chef baked bread and roasted potatoes.", "label": "food"}
+{"id": "en-test-02", "text": "We made tomato sauce for pizza.", "label": "food"}
+{"id": "en-test-03", "text": "The football team won the final match.", "label": "sports"}
+{"id": "en-test-04", "text": "The runner set a marathon record.", "label": "sports"}
+{"id": "en-test-05", "text": "The laptop battery needs a software update.", "label": "tech"}
+{"id": "en-test-06", "text": "The developer added memory to the cloud server.", "label": "tech"}

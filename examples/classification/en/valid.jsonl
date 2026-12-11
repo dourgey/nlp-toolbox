@@ -1,0 +1,6 @@
+{"id": "en-valid-01", "text": "The cafe added a chicken soup recipe.", "label": "food"}
+{"id": "en-valid-02", "text": "She ordered fresh bread with a tomato salad.", "label": "food"}
+{"id": "en-valid-03", "text": "The coach prepared the team for the match.", "label": "sports"}
+{"id": "en-valid-04", "text": "The swimmer won a medal in the final.", "label": "sports"}
+{"id": "en-valid-05", "text": "The server received a software patch.", "label": "tech"}
+{"id": "en-valid-06", "text": "My new laptop has a faster processor.", "label": "tech"}

@@ -1,0 +1,11 @@
+model: memm
+mode: flat
+output_dir: runs/ner/memm
+data:
+  train: examples/ner/zh_train.jsonl
+  test: examples/ner/zh_test.jsonl
+  predict: examples/ner/zh_predict.jsonl
+seed: 13
+learning_rate: 0.03
+epochs: 30
+num_threads: 1

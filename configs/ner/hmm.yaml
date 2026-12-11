@@ -1,0 +1,8 @@
+model: hmm
+mode: flat
+output_dir: runs/ner/hmm
+data:
+  train: examples/ner/zh_train.jsonl
+  test: examples/ner/zh_test.jsonl
+  predict: examples/ner/zh_predict.jsonl
+smoothing: 0.1

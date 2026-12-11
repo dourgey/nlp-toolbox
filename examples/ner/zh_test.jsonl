@@ -1,0 +1,2 @@
+{"id":"zh-test-1","text":"张三和李四到北京。","entities":[{"start":0,"end":2,"type":"PER"},{"start":3,"end":5,"type":"PER"},{"start":6,"end":8,"type":"LOC"}]}
+{"id":"zh-test-2","text":"清华大学开学了。","entities":[{"start":0,"end":4,"type":"ORG"}]}

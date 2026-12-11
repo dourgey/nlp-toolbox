@@ -1,0 +1,14 @@
+model: bert_crf
+mode: flat
+output_dir: runs/ner/bert_crf
+data:
+  train: examples/ner/zh_train.jsonl
+  test: examples/ner/zh_test.jsonl
+  predict: examples/ner/zh_predict.jsonl
+seed: 13
+epochs: 30
+num_threads: 1
+bert_hidden_size: 32
+bert_layers: 1
+bert_attention_heads: 4
+max_length: 64

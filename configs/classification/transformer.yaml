@@ -1,0 +1,13 @@
+model: transformer
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/transformer
+params:
+  heads: 4
+  layers: 2
+  embedding_dim: 32
+  epochs: 8

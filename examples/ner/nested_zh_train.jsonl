@@ -1,0 +1,4 @@
+{"id":"zh-nested-train-1","text":"北京大学开学。","entities":[{"start":0,"end":4,"type":"ORG"},{"start":0,"end":2,"type":"LOC"}]}
+{"id":"zh-nested-train-2","text":"王五进入北京大学。","entities":[{"start":0,"end":2,"type":"PER"},{"start":4,"end":8,"type":"ORG"},{"start":4,"end":6,"type":"LOC"}]}
+{"id":"zh-nested-train-3","text":"北京欢迎你。","entities":[{"start":0,"end":2,"type":"LOC"}]}
+{"id":"zh-nested-train-4","text":"今天下雨。","entities":[]}

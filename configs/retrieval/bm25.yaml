@@ -1,0 +1,11 @@
+model: bm25
+seed: 42
+output_dir: runs/retrieval/bm25
+top_k: 10
+data:
+  corpus: examples/retrieval/corpus.jsonl
+  queries: examples/retrieval/test_queries.jsonl
+  qrels: examples/retrieval/test_qrels.jsonl
+model_params:
+  k1: 1.2
+  b: 0.75

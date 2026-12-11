@@ -1,0 +1,11 @@
+model: nb-svm
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/nb-svm
+params:
+  alpha: 1.0
+  c: 1.0

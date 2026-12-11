@@ -1,0 +1,15 @@
+model: global_pointer
+mode: nested
+output_dir: runs/ner/global_pointer_en
+data:
+  train: examples/ner/nested_en_train.jsonl
+  test: examples/ner/nested_en_test.jsonl
+  predict: examples/ner/nested_en_predict.jsonl
+seed: 13
+epochs: 60
+num_threads: 1
+bert_hidden_size: 32
+bert_layers: 1
+bert_attention_heads: 4
+pointer_head_size: 16
+max_length: 64

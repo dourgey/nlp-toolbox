@@ -1,0 +1,12 @@
+model: han
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/han
+params:
+  max_sentences: 10
+  max_words: 24
+  epochs: 8

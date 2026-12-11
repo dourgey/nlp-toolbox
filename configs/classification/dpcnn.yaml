@@ -1,0 +1,12 @@
+model: dpcnn
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/dpcnn
+params:
+  blocks: 3
+  filters: 24
+  epochs: 8

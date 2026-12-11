@@ -1,0 +1,4 @@
+{"id":"en-train-1","text":"Alice moved to Paris.","entities":[{"start":0,"end":5,"type":"PER"},{"start":15,"end":20,"type":"LOC"}]}
+{"id":"en-train-2","text":"Bob works at Acme.","entities":[{"start":0,"end":3,"type":"PER"},{"start":13,"end":17,"type":"ORG"}]}
+{"id":"en-train-3","text":"Acme hired Alice in Paris.","entities":[{"start":0,"end":4,"type":"ORG"},{"start":11,"end":16,"type":"PER"},{"start":20,"end":25,"type":"LOC"}]}
+{"id":"en-train-4","text":"Nobody spoke.","entities":[]}

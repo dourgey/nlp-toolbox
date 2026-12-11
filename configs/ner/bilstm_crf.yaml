@@ -1,0 +1,15 @@
+model: bilstm_crf
+mode: flat
+output_dir: runs/ner/bilstm_crf
+data:
+  train: examples/ner/zh_train.jsonl
+  test: examples/ner/zh_test.jsonl
+  predict: examples/ner/zh_predict.jsonl
+seed: 13
+epochs: 30
+num_threads: 1
+embedding_dim: 4
+hidden_dim: 24
+word2vec_path: examples/ner/zh_word2vec.txt
+lexicon_path: examples/ner/zh_lexicon.tsv
+lexicon_dim: 12

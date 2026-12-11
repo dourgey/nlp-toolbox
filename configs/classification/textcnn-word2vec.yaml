@@ -1,0 +1,18 @@
+model: textcnn
+seed: 42
+data:
+  train: examples/classification/en/train.jsonl
+  valid: examples/classification/en/valid.jsonl
+  test: examples/classification/en/test.jsonl
+  predict: examples/classification/en/predict.jsonl
+output_dir: runs/classification/textcnn-word2vec
+params:
+  kernels:
+  - 2
+  - 3
+  - 4
+  filters: 24
+  epochs: 8
+  embedding_dim: 6
+  word2vec: examples/classification/en/toy-word2vec.txt
+  freeze_embeddings: false

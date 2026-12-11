@@ -1,0 +1,10 @@
+model: knn
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/knn
+params:
+  neighbors: 3

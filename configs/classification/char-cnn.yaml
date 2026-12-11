@@ -1,0 +1,16 @@
+model: char-cnn
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/char-cnn
+params:
+  kernels:
+  - 3
+  - 4
+  - 5
+  filters: 24
+  epochs: 8
+  max_tokens: 128

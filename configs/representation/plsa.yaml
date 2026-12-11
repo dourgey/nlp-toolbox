@@ -1,0 +1,7 @@
+model: plsa
+seed: 42
+data:
+  train: examples/representation/train.jsonl
+  predict: examples/representation/predict.jsonl
+output_dir: runs/representation/plsa
+dimension: 3

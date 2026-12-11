@@ -1,0 +1,7 @@
+model: dictionary
+mode: flat
+output_dir: runs/ner/dictionary_en
+data:
+  train: examples/ner/en_train.jsonl
+  test: examples/ner/en_test.jsonl
+  predict: examples/ner/en_predict.jsonl

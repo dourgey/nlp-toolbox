@@ -1,0 +1,1 @@
+{"id":"en-nested-test-1","text":"Alice spoke at New York University.","entities":[{"start":0,"end":5,"type":"PER"},{"start":15,"end":23,"type":"LOC"},{"start":15,"end":34,"type":"ORG"}]}

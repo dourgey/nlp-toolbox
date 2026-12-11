@@ -1,0 +1,24 @@
+model: dual_encoder
+seed: 42
+output_dir: runs/retrieval/dual_encoder
+top_k: 10
+data:
+  corpus: examples/retrieval/corpus.jsonl
+  train_queries: examples/retrieval/train_queries.jsonl
+  train_qrels: examples/retrieval/train_qrels.jsonl
+  queries: examples/retrieval/test_queries.jsonl
+  qrels: examples/retrieval/test_qrels.jsonl
+model_params:
+  pretrained: intfloat/multilingual-e5-small
+  revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+  query_prefix: 'query: '
+  passage_prefix: 'passage: '
+  max_length: 96
+  batch_size: 8
+  device: auto
+training:
+  epochs: 1
+  batch_size: 4
+  learning_rate: 0.00002
+  temperature: 0.05
+  negatives_per_query: 1

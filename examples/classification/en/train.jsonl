@@ -1,0 +1,24 @@
+{"id": "en-train-01", "text": "The bakery sells fresh bread every morning.", "label": "food"}
+{"id": "en-train-02", "text": "I ordered soup and a sandwich for lunch.", "label": "food"}
+{"id": "en-train-03", "text": "We ate noodles with vegetables at the restaurant.", "label": "food"}
+{"id": "en-train-04", "text": "This recipe adds garlic to the roasted potatoes.", "label": "food"}
+{"id": "en-train-05", "text": "The chef used ripe tomatoes to make the sauce.", "label": "food"}
+{"id": "en-train-06", "text": "A warm pizza came out of the oven.", "label": "food"}
+{"id": "en-train-07", "text": "I baked a chocolate cake for dessert.", "label": "food"}
+{"id": "en-train-08", "text": "They serve rice and fish at the cafe.", "label": "food"}
+{"id": "en-train-09", "text": "The team won the football match on Sunday.", "label": "sports"}
+{"id": "en-train-10", "text": "She scored a goal in the final minute.", "label": "sports"}
+{"id": "en-train-11", "text": "The tennis player trained for a tournament.", "label": "sports"}
+{"id": "en-train-12", "text": "The coach called for more practice before the match.", "label": "sports"}
+{"id": "en-train-13", "text": "A basketball game will start at seven.", "label": "sports"}
+{"id": "en-train-14", "text": "The runner finished the marathon with a new record.", "label": "sports"}
+{"id": "en-train-15", "text": "Fans watched the baseball team win.", "label": "sports"}
+{"id": "en-train-16", "text": "The swimmer earned a medal at the competition.", "label": "sports"}
+{"id": "en-train-17", "text": "The latest software update fixes a network error.", "label": "tech"}
+{"id": "en-train-18", "text": "A new computer uses a faster processor.", "label": "tech"}
+{"id": "en-train-19", "text": "The phone app stores files in the cloud.", "label": "tech"}
+{"id": "en-train-20", "text": "The developer deployed the code to the server.", "label": "tech"}
+{"id": "en-train-21", "text": "We added more memory to the computer.", "label": "tech"}
+{"id": "en-train-22", "text": "The new battery powers the laptop all day.", "label": "tech"}
+{"id": "en-train-23", "text": "A security patch protects the wireless router.", "label": "tech"}
+{"id": "en-train-24", "text": "The software team tested the mobile app.", "label": "tech"}

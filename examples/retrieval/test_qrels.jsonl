@@ -1,0 +1,6 @@
+{"query_id":"test-en-1","doc_id":"en-library","relevance":3}
+{"query_id":"test-en-1","doc_id":"en-library-policy","relevance":2}
+{"query_id":"test-en-1","doc_id":"zh-library","relevance":2}
+{"query_id":"test-zh-1","doc_id":"zh-train","relevance":3}
+{"query_id":"test-zh-1","doc_id":"zh-train-policy","relevance":2}
+{"query_id":"test-zh-1","doc_id":"en-train","relevance":2}

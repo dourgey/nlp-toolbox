@@ -1,0 +1,11 @@
+model: logistic-regression
+seed: 42
+data:
+  train: examples/classification/en/train.jsonl
+  valid: examples/classification/en/valid.jsonl
+  test: examples/classification/en/test.jsonl
+  predict: examples/classification/en/predict.jsonl
+output_dir: runs/classification/logistic-regression
+params:
+  c: 1.0
+  word_ngrams: 2

@@ -1,0 +1,15 @@
+model: bert
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/bert
+params:
+  checkpoint: google-bert/bert-base-chinese
+  epochs: 2
+  batch_size: 8
+  max_tokens: 64
+  learning_rate: 2.0e-05
+  device: cpu

@@ -1,0 +1,1 @@
+{"id":"zh-nested-test-1","text":"王五参观北京大学。","entities":[{"start":0,"end":2,"type":"PER"},{"start":4,"end":8,"type":"ORG"},{"start":4,"end":6,"type":"LOC"}]}

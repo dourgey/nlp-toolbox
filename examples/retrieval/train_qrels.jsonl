@@ -1,0 +1,10 @@
+{"query_id":"train-en-1","doc_id":"en-coffee","relevance":3}
+{"query_id":"train-en-1","doc_id":"zh-coffee","relevance":2}
+{"query_id":"train-en-1","doc_id":"en-garden","relevance":0}
+{"query_id":"train-en-2","doc_id":"en-garden","relevance":3}
+{"query_id":"train-en-2","doc_id":"zh-garden","relevance":2}
+{"query_id":"train-zh-1","doc_id":"en-bike","relevance":2}
+{"query_id":"train-zh-1","doc_id":"zh-bike","relevance":3}
+{"query_id":"train-zh-2","doc_id":"en-recycling","relevance":2}
+{"query_id":"train-zh-2","doc_id":"zh-recycling","relevance":3}
+{"query_id":"train-zh-2","doc_id":"zh-museum","relevance":0}

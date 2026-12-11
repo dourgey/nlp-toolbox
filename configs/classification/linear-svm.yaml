@@ -1,0 +1,11 @@
+model: linear-svm
+seed: 42
+data:
+  train: examples/classification/zh/train.jsonl
+  valid: examples/classification/zh/valid.jsonl
+  test: examples/classification/zh/test.jsonl
+  predict: examples/classification/zh/predict.jsonl
+output_dir: runs/classification/linear-svm
+params:
+  c: 1.0
+  word_ngrams: 2

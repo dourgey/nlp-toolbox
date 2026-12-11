@@ -1,0 +1,8 @@
+model: dictionary
+mode: flat
+output_dir: runs/ner/dictionary
+data:
+  train: examples/ner/zh_train.jsonl
+  test: examples/ner/zh_test.jsonl
+  predict: examples/ner/zh_predict.jsonl
+lexicon_path: examples/ner/zh_lexicon.tsv

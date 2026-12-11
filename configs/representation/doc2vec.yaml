@@ -1,0 +1,9 @@
+model: doc2vec
+seed: 42
+data:
+  train: examples/representation/train.jsonl
+  predict: examples/representation/predict.jsonl
+output_dir: runs/representation/doc2vec
+dimension: 32
+window: 3
+epochs: 15

@@ -1,0 +1,4 @@
+{"id":"en-nested-train-1","text":"New York University hired Alice.","entities":[{"start":0,"end":8,"type":"LOC"},{"start":0,"end":19,"type":"ORG"},{"start":26,"end":31,"type":"PER"}]}
+{"id":"en-nested-train-2","text":"Alice works at New York University.","entities":[{"start":0,"end":5,"type":"PER"},{"start":15,"end":23,"type":"LOC"},{"start":15,"end":34,"type":"ORG"}]}
+{"id":"en-nested-train-3","text":"Alice visited New York.","entities":[{"start":0,"end":5,"type":"PER"},{"start":14,"end":22,"type":"LOC"}]}
+{"id":"en-nested-train-4","text":"It rained yesterday.","entities":[]}
